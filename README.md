@@ -4,6 +4,10 @@ A modern, type-safe browser extension starter template that helps you build exte
 
 English | [简体中文](README_zh.md)
 
+> [!IMPORTANT]
+> This template is no longer maintained.
+> For new browser extension projects, we recommend [WXT](https://github.com/wxt-dev/wxt), a next-generation framework with file-based entrypoints, hot module replacement, and support for Manifest V2 and V3.
+
 ## ✨ Why Use This Template?
 
 * **Type Safety**: Built-in end-to-end type safety with tRPC
@@ -128,13 +132,6 @@ pnpm build --target=opera-mv3
 ```
 
 For Safari development, build with `--target=safari-mv3` and use the Safari Web Extension converter tool.
-
-## 🤝 Contributing
-
-This template is open to improvements. Feel free to:
-- Submit bug reports
-- Propose new features
-- Create pull requests
 
 ## 📄 License
 

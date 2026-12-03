@@ -4,6 +4,10 @@
 
 [English](README.md) | 简体中文
 
+> [!IMPORTANT]
+> 此模板已停止维护。
+> 新建浏览器扩展时，推荐使用新一代开发框架 [WXT](https://github.com/wxt-dev/wxt)。它支持基于文件的入口、热更新以及 Manifest V2 和 V3。
+
 ## ✨ 为什么选择这个模板？
 
 * **类型安全**: 基于 tRPC 的端到端类型安全
@@ -128,13 +132,6 @@ pnpm build --target=opera-mv3
 ```
 
 对于 Safari 开发，使用 `--target=safari-mv3` 构建，然后使用 Safari Web Extension 转换工具进行转换。
-
-## 🤝 贡献
-
-欢迎改进这个模板:
-- 提交 bug 报告
-- 提出新功能建议
-- 创建 pull request
 
 ## 📄 许可证
 
